@@ -1,0 +1,8 @@
+name: My First Robot
+on: [push]
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say the magic words
+        run: echo "Hello! I am the robot and I am working."
